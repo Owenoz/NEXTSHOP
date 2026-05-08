@@ -38,13 +38,11 @@ git push -u origin main
    - **Build Command**: `npm run build`
    - **Output Directory**: .next
 
-4. Add Environment Variables:
-   ```
-   NEXT_PUBLIC_SUPABASE_URL=https://placeholder.supabase.co
-   NEXT_PUBLIC_SUPABASE_ANON_KEY=placeholder-key
-   ```
+4. **Skip environment variables** (app works with mock data)
 
 5. Click "Deploy"
+
+6. **Optional**: Add environment variables later if you want real database
 
 ### Option B: Deploy via Vercel CLI
 ```bash
@@ -74,12 +72,14 @@ vercel --prod
 ### Via Vercel Dashboard:
 1. Go to your project on Vercel
 2. Click "Settings" → "Environment Variables"
-3. Add these variables:
+3. **OPTIONAL**: Add these variables only if using real Supabase:
 
 ```
-NEXT_PUBLIC_SUPABASE_URL=https://placeholder.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=placeholder-key
+NEXT_PUBLIC_SUPABASE_URL=your_real_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_real_supabase_key
 ```
+
+**Note:** The app works perfectly without these variables using mock data. Only add them if you want to connect a real database.
 
 ### For Production with Real Supabase:
 1. Create a Supabase project at https://supabase.com

@@ -55,28 +55,43 @@ A high-performance e-commerce MVP built with Next.js 14, inspired by Jumia and A
 
 ### Prerequisites
 - Node.js 18+ installed
-- Supabase account
+- npm or yarn
 
 ### Installation
 
 1. Clone the repository
+```bash
+git clone https://github.com/YOUR_USERNAME/next-shop-ltd.git
+cd next-shop-ltd
+```
+
 2. Install dependencies:
 ```bash
 npm install
 ```
 
-3. Create a `.env.local` file:
-```env
-NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
-```
-
-4. Run the development server:
+3. Run the development server:
 ```bash
 npm run dev
 ```
 
-5. Open [http://localhost:3000](http://localhost:3000)
+4. Open [http://localhost:3000](http://localhost:3000)
+
+**That's it!** The app works out of the box with mock data. No environment variables needed for local development.
+
+### Optional: Connect Real Database
+
+Only if you want to replace mock data with a real database:
+
+1. Create a Supabase project at https://supabase.com
+2. Copy `.env.example` to `.env.local`
+3. Add your Supabase credentials
+4. Run the SQL schema from [DEPLOYMENT.md](./DEPLOYMENT.md)
+
+```bash
+cp .env.example .env.local
+# Edit .env.local with your credentials
+```
 
 ### Supabase Setup
 

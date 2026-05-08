@@ -18,10 +18,12 @@ git push -u origin main
 ### 2️⃣ Deploy to Vercel
 1. Go to https://vercel.com/new
 2. Import your GitHub repository
-3. Click "Deploy" (use default settings)
+3. Click "Deploy" (no environment variables needed!)
 4. Done! Your site is live 🎉
 
-### 3️⃣ Optional: Add Real Database
+### 3️⃣ Optional: Add Real Database (Later)
+The app works perfectly with mock data. Only do this if you need a real database:
+
 1. Create Supabase project: https://supabase.com
 2. Copy your credentials
 3. Add to Vercel:
@@ -36,6 +38,8 @@ npm install
 npm run dev
 ```
 Open http://localhost:3000
+
+**No environment variables needed!** The app works with mock data out of the box.
 
 ## What's Included
 ✅ 20+ Products with images
